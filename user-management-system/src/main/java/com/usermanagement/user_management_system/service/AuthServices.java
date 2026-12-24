@@ -6,7 +6,7 @@ import com.usermanagement.user_management_system.dto.request.LoginRequest;
 import com.usermanagement.user_management_system.dto.response.LoginResponse;
 
 /**
- * @author lenovo
+ * @author Rajan kumar
  * @version 1.0
  * Practise_Project
  * @since 7/21/2026
