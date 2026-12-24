@@ -6,7 +6,7 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.stereotype.Component;
 
 /**
- * @author lenovo
+ * @author Rajan kumar
  * @version 1.0
  * Practise_Project
  * @since 7/22/2026
