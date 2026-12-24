@@ -4,7 +4,7 @@ import com.usermanagement.user_management_system.enums.Role;
 import lombok.*;
 
 /**
- * @author lenovo
+ * @author Rajan kumar
  * @version 1.0
  * Practise_Project
  * @since 7/15/2026
