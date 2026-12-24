@@ -6,6 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="5feadfcc-c318-4616-8faa-3a70b2d1b340" name="Changes" comment="ngnix confg templates">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user-management-system/src/main/java/com/usermanagement/user_management_system/common/response/ErrorResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-management-system/src/main/java/com/usermanagement/user_management_system/common/response/ErrorResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user-management-system/src/main/java/com/usermanagement/user_management_system/common/response/constants/ErrorCodes.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-management-system/src/main/java/com/usermanagement/user_management_system/common/response/constants/ErrorCodes.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/user-management-system/src/main/java/com/usermanagement/user_management_system/config/AppConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/user-management-system/src/main/java/com/usermanagement/user_management_system/config/AppConfig.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -223,14 +226,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1785244887455</updated>
-    </task>
-    <task id="LOCAL-00053" summary="application.properties">
-      <option name="closed" value="true" />
-      <created>1786519351591</created>
-      <option name="number" value="00053" />
-      <option name="presentableId" value="LOCAL-00053" />
-      <option name="project" value="LOCAL" />
-      <updated>1786519351592</updated>
     </task>
     <task id="LOCAL-00054" summary="application.properties">
       <option name="closed" value="true" />
@@ -616,7 +611,15 @@
       <option name="project" value="LOCAL" />
       <updated>1788766609955</updated>
     </task>
-    <option name="localTasksCounter" value="102" />
+    <task id="LOCAL-00102" summary="ngnix confg templates">
+      <option name="closed" value="true" />
+      <created>1796894264473</created>
+      <option name="number" value="00102" />
+      <option name="presentableId" value="LOCAL-00102" />
+      <option name="project" value="LOCAL" />
+      <updated>1796894264473</updated>
+    </task>
+    <option name="localTasksCounter" value="103" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
