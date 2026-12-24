@@ -4,7 +4,7 @@ import com.usermanagement.user_management_system.entity.RefreshToken;
 import com.usermanagement.user_management_system.entity.User;
 
 /**
- * @author lenovo
+ * @author Rajan kumar
  * @version 1.0
  * Practise_Project
  * @since 7/22/2026
