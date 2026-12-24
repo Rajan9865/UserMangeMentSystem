@@ -1,13 +1,12 @@
 package com.usermanagement.user_management_system.entity;
 
-import com.usermanagement.user_management_system.service.AuthServices;
 import jakarta.persistence.*;
 import lombok.*;
 
 import java.time.LocalDateTime;
 
 /**
- * @author lenovo
+ * @author Rajan kumar
  * @version 1.0
  * Practise_Project
  * @since 7/22/2026
