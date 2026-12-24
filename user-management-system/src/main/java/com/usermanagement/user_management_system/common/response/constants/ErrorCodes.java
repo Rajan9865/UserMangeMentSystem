@@ -1,7 +1,7 @@
 package com.usermanagement.user_management_system.common.response.constants;
 
 /**
- * @author lenovo
+ * @author Rajan kumar
  * @version 1.0
  * Practise_Project
  * @since 7/17/2026
